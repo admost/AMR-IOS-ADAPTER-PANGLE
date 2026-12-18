@@ -3,6 +3,10 @@
 Changelog for AMRAdapterPangle. 
 Ads-Global [changelog](https://www.pangleglobal.com/integration/integrate-pangle-sdk-for-ios)
 
+## [8.5.0] - 2026-12-18
+### Updated
+- Official release for Ads-Global 8.5.0.6 (Swift Package Manager only; Ads-Global 8.5.0.6 is not on CocoaPods)
+
 ## [8.4.2] - 2026-11-30
 ### Updated
 - Official release for Ads-Global 8.4.0.9

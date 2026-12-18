@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.84"),
-        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", .exact("8.4.0-release.9"))
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", .exact("8.5.0-release.6"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterPangleLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-PANGLE/releases/download/8.4.2/AMRAdapterTiktok.xcframework.zip",
-            checksum: "2c2c27a2258226e17ce492c6944e1b99ef2171f130522de3421c48af9be221c9"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-PANGLE/releases/download/8.5.0/AMRAdapterTiktok.xcframework.zip",
+            checksum: "fb5bf87b2990b40b60496981501a19c488948250b0bdafc41ee2190ddce979a4"
         )
     ]
 )
